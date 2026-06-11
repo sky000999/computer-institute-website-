@@ -18,3 +18,4 @@ View your app in AI Studio: https://ai.studio/apps/a21bcc1e-612f-4e65-9b25-1c7ea
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+change website name into shriyam computer institute 
